@@ -1,0 +1,7 @@
+numpy
+scipy
+onnx
+onnxruntime
+
+# Optional: only for model generation (make_mini_resnet.py) and check_model.py
+torch
